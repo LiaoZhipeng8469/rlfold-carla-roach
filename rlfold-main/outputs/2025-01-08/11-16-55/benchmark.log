@@ -1,0 +1,3 @@
+[2025-01-08 11:16:56,916][utils.server_utils][INFO] - Kill Carla Servers!
+[2025-01-08 11:17:01,927][__main__][INFO] - Start new env from task_idx 0
+[2025-01-08 11:17:26,510][__main__][INFO] - Start Benchmarking! env_idx: 0, suite_name: _NoCrash-v2_Town01_lbc_train_eval

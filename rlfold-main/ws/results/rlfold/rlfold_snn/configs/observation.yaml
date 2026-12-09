@@ -1,0 +1,37 @@
+control:
+  module: actor_state.control
+gnss:
+  module: navigation.gnss
+image_seg:
+  distort_images: false
+  fov: 90
+  height: 256
+  location:
+  - 1.5
+  - 0.0
+  - 2.4
+  module: camera.semantic_segmentation
+  rotation:
+  - 0.0
+  - 0.0
+  - 0.0
+  width: 512
+monitor:
+  distort_images: false
+  fov: 90
+  height: 360
+  location:
+  - -8.5
+  - 0.0
+  - 3.0
+  module: camera.rgb
+  rotation:
+  - 0.0
+  - 0.0
+  - 0.0
+  width: 640
+speed:
+  module: actor_state.speed
+waypoints:
+  module: navigation.waypoint_plan
+  steps: 10

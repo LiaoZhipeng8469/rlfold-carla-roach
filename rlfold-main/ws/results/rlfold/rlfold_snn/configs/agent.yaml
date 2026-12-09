@@ -1,0 +1,79 @@
+entry_point: agents.rlfold.agent_snn:Agent
+kwargs:
+  actor_config:
+    entry_point_speed: agents.models.rl_networks.actor_network_speed_2stds_unc:SpikeActorNetwork
+    entry_point_steer: agents.models.rl_networks.actor_network_steer:SpikeActorNetwork
+    epsilon: 1.0e-06
+    fc_dims: 1024
+    log_sig_max: 2
+    log_sig_min: -10
+    time_step: 5
+  augmentation_config:
+    pad: 8
+    use_aug: true
+  control_config:
+    pid:
+      dt: 0.1
+      kd: 0.001
+      ki: 0.2
+      kp: 1.0
+  critic_config:
+    entry_point: agents.models.rl_networks.critic_network:CriticNetwork
+    fc_dims: 1024
+    tau: 0.01
+  experiment_path: D:/ws/robotic/rlfold-main/ws/results/rlfold/rlfold_snn
+  image_seg_config:
+    entry_point: agents.models.image_seg.image_seg:ImageEncoder
+    image_size: 256
+    out_dims: 256
+  init_memory: true
+  maximum_speed: 5
+  memory_config:
+    capacity: 100000
+    num_workers: 4
+    obs_info:
+      desired_speed:
+        dtype: &id001 !!python/name:numpy.float32 ''
+        shape: !!python/tuple
+        - 1
+      image_seg:
+        dtype: !!python/name:numpy.uint8 ''
+        shape: !!python/tuple
+        - 1
+        - 256
+        - 256
+      vehicle_measurements:
+        dtype: *id001
+        shape: !!python/tuple
+        - 2
+      waypoints:
+        dtype: *id001
+        shape: !!python/tuple
+        - 10
+        - 2
+  training_config:
+    alpha: 0.2
+    automatic_alpha: true
+    batch_size: 128
+    deque_size: 2
+    device: cuda:0
+    discount_factor: 0.85
+    grad_clip: 100.0
+    log_every: 1000
+    lr: 0.001
+    lr_alpha: 1.0e-05
+    n_step: 1
+    repeat_action: 2
+    target_update_interval: 1
+    unc_threshold: 0.8
+    weight_decay: 0.0
+  vehicle_measurements_config:
+    entry_point: agents.models.vehicle_measurements.vehicle_measurements:VehicleMeasurementsEncoder
+    fc_dims: 8
+    num_inputs: 2
+    out_dims: 16
+  waypoints_config:
+    entry_point: agents.models.waypoints.waypoints:WayConv1D
+    fc_dims: 20
+    num_waypoints: 10
+    out_dims: 32

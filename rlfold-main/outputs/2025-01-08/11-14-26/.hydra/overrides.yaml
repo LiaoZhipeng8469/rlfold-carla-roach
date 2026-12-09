@@ -1,0 +1,12 @@
+- resume=true
+- log_video=true
+- wb_project=iccv21-roach-benchmark
+- agent=roaming
+- actors.hero.agent=roaming
+- +agent/roaming/obs_configs=birdview
+- wb_group=Autopilot
+- wb_notes=Benchmark Autopilot on NoCrash-dense.
+- test_suites=nocrash_dense
+- seed=2021
+- +wb_sub_group=nocrash_dense-2021
+- no_rendering=true

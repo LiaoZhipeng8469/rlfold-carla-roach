@@ -1,0 +1,19 @@
+# @package _group_
+entry_point: agents_r.cilrs.models.sscilrs_model:SSCoILICRA
+kwargs:
+  freeze_value_head: false
+  freeze_action_head: false
+  measurements_neurons: [128, 128]
+  measurements_dropouts: [0.0, 0.0]
+  num_waypoints: 10
+  num_Measurements: 2
+  join_neurons: [512, 512, 256]
+  join_dropouts: [0.0, 0.0, 0.0]
+  speed_branch_neurons: [256, 256]
+  speed_branch_dropouts: [0.0, 0.5]
+  value_branch_neurons: [256, 256]
+  value_branch_dropouts: [0.0, 0.5]
+  number_of_branches: 6
+  branches_neurons: [256, 256]
+  branches_dropouts: [0.0, 0.5]
+  squash_outputs: false

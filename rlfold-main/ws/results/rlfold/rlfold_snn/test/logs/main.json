@@ -1,0 +1,14 @@
+{
+    "_metadata": {
+        "experiment_name": "rlfold_snn",
+        "description": "SAC with AE in empty env.",
+        "start_date": "20/01/2025 10:51:22",
+        "end_date": "20/01/2025 10:51:22",
+        "user": "root",
+        "version": "0.0"
+    },
+    "episode_saved": 0,
+    "steps_saved": 0,
+    "total_episodes": 0,
+    "total_steps": 0
+}

@@ -1,0 +1,7 @@
+[2025-09-25 15:41:19,208][__main__][INFO] - BC dataset /root/siton-data-publiceData/dataset/carla/bc/expert size: 85.35G
+[2025-09-25 15:41:19,208][__main__][INFO] - train_il.py working directory: /root/siton-data-chenjun/ws/CARLA_ROACH/outputs/train/il_nocrash_ap
+[2025-09-25 15:41:38,975][agents_r.cilrs.models.trainer][INFO] - number of gpus: 2
+[2025-09-25 15:41:39,770][agents_r.cilrs.models.trainer][INFO] - trainable parameters: 2.23M
+[2025-09-25 15:41:39,776][agents_r.cilrs.models.utils.dataset][INFO] - Loading training dataset
+[2025-09-25 15:41:39,776][agents_r.cilrs.models.utils.dataset][INFO] - Loading Expert.
+[2025-09-25 15:41:39,776][agents_r.cilrs.models.utils.dataset][INFO] - Loading: /root/siton-data-publiceData/dataset/carla/bc/expert/0001.h5
